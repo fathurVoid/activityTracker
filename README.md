@@ -12,6 +12,11 @@ manager.
 
 Identity values are configured in `src/config/student.ts`.
 
+## Live Demo
+
+- **Application:** https://activity-tracker-phi-one.vercel.app
+- **Source:** https://github.com/fathurVoid/activityTracker
+
 ## Features
 
 - Add an activity (title is required and cannot be whitespace-only)
@@ -42,6 +47,10 @@ npm run lint
 npm run build
 npm run preview
 ```
+
+Latest recorded verification: `typecheck`, `lint`, and `build` pass. Functional
+verification covered 15 interaction checks and 2 responsive layout checks; see
+the assignment report for the detailed results.
 
 ## Project structure
 
