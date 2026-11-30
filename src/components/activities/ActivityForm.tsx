@@ -21,6 +21,7 @@ export default function ActivityForm({
 
     if (!trimmedTitle) {
       setError('Activity title is required. Please enter a non-empty title.')
+      onClearFeedback()
       return
     }
 
